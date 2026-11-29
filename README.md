@@ -3,6 +3,10 @@
 
 ---
 
+[Project documentation RU](#технологии)
+
+---
+
 ## About Project
 
 ## Tech Stack
